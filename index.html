@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CRUD Task</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 min-h-screen">
+  <div class="max-w-4xl mx-auto p-6">
+    <h1 class="text-2xl font-bold mb-4 text-slate-800">💼 Şirkətlər Siyahısı</h1>
+    <div class="flex justify-end mb-4">
+      <button id="addBtn" class="bg-blue-600 text-white px-4 py-1 rounded hover:opacity-90">
+        Yeni Şirkət
+      </button>
+    </div>
+    <div class="bg-white shadow rounded overflow-x-auto">
+      <table class="w-full">
+        <thead class="bg-slate-100 text-left">
+          <tr>
+            <th class="p-3">ID</th>
+            <th class="p-3">Ad</th>
+            <th class="p-3">Departament</th>
+            <th class="p-3">Vəzifə</th>
+            <th class="p-3 text-right">Əməliyyat</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+    <p id="summary" class="text-sm text-slate-600 mt-4"></p>
+  </div>
+  <div id="modal" class="fixed inset-0 bg-black/40 hidden items-center justify-center">
+    <div class="bg-white rounded-lg p-5 w-full max-w-md shadow">
+      <h2 class="text-lg font-semibold mb-3">Şirkət Məlumatı</h2>
+      <form id="form" class="space-y-3">
+        <input id="name" placeholder="Şirkət adı" class="border rounded px-3 py-2 w-full" required />
+        <input id="dept" placeholder="Departament" class="border rounded px-3 py-2 w-full" required />
+        <input id="title" placeholder="Vəzifə" class="border rounded px-3 py-2 w-full" required />
+        <div class="flex justify-end gap-2">
+          <button type="button" id="close" class="border px-3 py-1 rounded">Bağla</button>
+          <button type="submit" class="bg-blue-600 text-white px-3 py-1 rounded">Göndər</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  
+<script src="./main.js"></script>
+</body>
+</html>
